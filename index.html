@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vantiq Consulting · Automatiza tu atención al cliente con IA</title>
+<meta name="claude:search" content="Web de una consultoría de inteligencia artificial. Presenta un asistente de WhatsApp para atención al cliente de clínicas dentales y de fisioterapia, cómo se trabaja en cinco pasos, preguntas frecuentes y un formulario para reservar una demostración gratuita. Diseño cálido en crema, verde petróleo y dorado, con titulares en serif. También: landing page, página de servicios, consultora de automatización.">
+<meta name="description" content="Consultoría de inteligencia artificial: ordeno y automatizo la atención al cliente de negocios pequeños, con trato directo y sin jerga.">
+<style>
+:root{
+  --bg:#fbf3e8; --card:#ffffff; --ink:#16302b; --muted:#5a6b65; --line:#eadfcc;
+  --deep:#0f4a40; --teal:#1f7a63; --gold:#c9a24b; --soft:#f2e7d3; --on-deep:#fbf3e8;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0e1f1b;--card:#14302a;--ink:#f3ead9;--muted:#b4c4bc;--line:#24453c;--soft:#1a3a33;--deep:#0b3a32;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0e1f1b;--card:#14302a;--ink:#f3ead9;--muted:#b4c4bc;--line:#24453c;--soft:#1a3a33;--deep:#0b3a32;color-scheme:dark}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+h1,h2,h3,.brand{font-family:Georgia,"Times New Roman",serif;line-height:1.2}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+a{color:var(--teal)}
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.brand{font-size:1.25rem;font-weight:700;color:var(--deep);text-decoration:none;margin-right:auto}
+.brand b{color:var(--gold)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .brand{color:var(--ink)}}
+nav{display:flex;gap:16px;font-size:.92rem;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;opacity:.85} nav a:hover{opacity:1;color:var(--teal)}
+@media(max-width:820px){nav{order:3;width:100%;padding-bottom:2px}}
+.btn{display:inline-block;background:var(--deep);color:var(--on-deep);border:0;border-radius:12px;padding:14px 26px;font:600 1rem system-ui,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{filter:brightness(1.15)}
+.btn.gold{background:var(--gold);color:#1d2a26}
+.btn.small{padding:9px 16px;font-size:.88rem}
+.btn.line{background:transparent;color:var(--deep);border:2px solid var(--deep)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.line{color:var(--ink);border-color:var(--ink)} :root:not([data-theme="light"]) .btn:not(.gold):not(.line){background:var(--teal);color:#fff}}
+section{padding:64px 0}
+.eyebrow{color:#8a6a1f;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .eyebrow{color:var(--gold)}}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:10px 0 16px;color:var(--deep)}
+h2{font-size:clamp(1.6rem,4.5vw,2.2rem);margin:6px 0 12px;color:var(--deep)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) h1,:root:not([data-theme="light"]) h2{color:var(--ink)}}
+.lead{font-size:1.12rem;color:var(--muted);max-width:640px}
+.hero{padding:56px 0 40px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.note{font-size:.85rem;color:var(--muted);margin-top:12px}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:34px}
+.trust div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:.92rem}
+.trust b{display:block;font-family:Georgia,serif;color:var(--teal);margin-bottom:2px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{margin:0 0 6px;font-size:1.15rem;color:var(--deep)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .card h3{color:var(--ink)}}
+.card p{margin:0;color:var(--muted);font-size:.96rem}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1d2a26;font-weight:700;margin-bottom:10px}
+.band{background:var(--soft)}
+.ticks{list-style:none;padding:0;margin:14px 0}
+.ticks li{padding:5px 0 5px 28px;position:relative}
+.ticks li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.soon{border:2px dashed var(--line);background:transparent}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px}
+.svc .card{border-style:dashed;background:transparent}
+.svc .ic{font-size:1.6rem;display:block;margin-bottom:6px}
+.tag{display:inline-block;background:var(--soft);color:#6b5217;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tag{color:var(--gold)}}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.wide{grid-column:span 2}
+@media(max-width:640px){.wide{grid-column:auto}}
+.clin{background-color:var(--soft);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%231f7a63' stroke-opacity='.12' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 18c-6 0-9 5-8 11s3 14 6 14 2-8 6-8 3 8 6 8 5-8 6-14-2-11-8-11c-4 0-5 2-7 2s-3-2-7-2z'/%3E%3Cpath d='M58 66q11 11 22 0'/%3E%3C/g%3E%3C/svg%3E")}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;max-width:380px;margin:0 auto}
+.chat .h{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px;font-weight:600}
+.chat .h i{width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-style:normal;font-family:Georgia,serif}
+.b{max-width:85%;padding:9px 13px;border-radius:14px;margin:7px 0;font-size:.92rem}
+.b.p{background:var(--soft);margin-left:auto;border-bottom-right-radius:4px}
+.b.l{background:var(--teal);color:#fff;border-bottom-left-radius:4px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);margin:8px 0 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 64px;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1d2a26;font-weight:700;display:grid;place-items:center}
+.steps b{display:block}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+label{display:block;font-weight:600;margin:14px 0 6px;font-size:.92rem}
+input,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+textarea{min-height:110px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.88rem;color:var(--muted)}
+.chk input{width:auto;margin-top:4px}
+.msg{display:none;margin-top:10px;font-size:.9rem;color:#b23b3b}
+.msg.ok{color:var(--teal)}
+footer{background:var(--deep);color:var(--on-deep);padding:34px 0;font-size:.9rem}
+footer a{color:var(--gold)}
+.pend{background:#fff3cd;color:#5c4400;padding:0 4px;border-radius:4px}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="#inicio">Vantiq<b>.</b> Consulting</a>
+  <nav>
+    <a href="#servicios">Servicios</a><a href="#clinicas">Clínicas</a><a href="#como-trabajamos">Cómo trabajamos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn small gold cta" href="#contacto">Reserva tu demostración</a>
+</div></div>
+
+<main id="inicio">
+<section class="hero"><div class="wrap">
+  <span class="eyebrow">Consultoría de IA</span>
+  <h1>Tu atención al cliente, ordenada y atendida a cualquier hora</h1>
+  <p class="lead">Ayudo a negocios pequeños a ordenar y automatizar su atención al cliente y sus procesos con inteligencia artificial. Con trato directo, sin jerga técnica y sin complicarte la vida.</p>
+  <div class="actions">
+    <a class="btn gold cta" href="#contacto">Reserva tu demostración gratuita de 15 minutos</a>
+    <a class="btn line" href="#como-trabajamos">Ver cómo trabajamos</a>
+  </div>
+  <p class="note">Sin compromiso. Te enseño el asistente funcionando con los datos de tu negocio.</p>
+  <div class="trust">
+    <div><b>Tus datos son tuyos</b>El número de WhatsApp y los datos de tus pacientes o clientes son de tu negocio.</div>
+    <div><b>Cumplimiento RGPD</b>Contrato de encargado de tratamiento de datos.</div>
+    <div><b>Una persona, no un call center</b>Hablas siempre directamente conmigo.</div>
+    <div><b>Sin ataduras ocultas</b>El servicio se puede pausar o dar de baja según contrato.</div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <span class="eyebrow">Cómo funciona</span>
+  <h2>Tres ideas sencillas</h2>
+  <div class="grid3">
+    <div class="card"><span class="num">1</span><h3>Hablamos 15 minutos</h3><p>Me cuentas cómo atiendes hoy a tus clientes y qué te quita más tiempo.</p></div>
+    <div class="card"><span class="num">2</span><h3>Lo preparo con tus datos</h3><p>Configuro el asistente con la información de tu negocio y lo probamos juntos.</p></div>
+    <div class="card"><span class="num">3</span><h3>Tu equipo gana tranquilidad</h3><p>Lo repetitivo lo atiende el asistente; las personas, lo importante.</p></div>
+  </div>
+</div></section>
+
+<section id="servicios"><div class="wrap">
+  <span class="eyebrow">Servicios</span>
+  <h2>Empezamos por lo que más se nota</h2>
+  <div class="grid3" style="grid-template-columns:1fr">
+    <div class="card">
+      <span class="tag" style="background:var(--deep);color:var(--on-deep)">Disponible</span>
+      <h3>Asistente de WhatsApp para atención al cliente</h3>
+      <p>Un asistente que responde en segundos, a cualquier hora, y que se coordina con tu agenda y con tu equipo. Pensado primero para clínicas y negocios con citas.</p>
+      <ul class="ticks"><li>Responde dudas frecuentes con la información de tu negocio</li><li>Gestiona citas: agendar, cambiar y cancelar</li><li>Avisa a una persona cuando hace falta</li></ul>
+      <div class="actions" style="margin-top:14px"><a class="btn" href="#clinicas">Ver el servicio para clínicas</a><a class="btn line" href="https://claude.ai/artifact/QBYhkqBKRT4Kxdqb7uPkYD" target="_blank" rel="noopener">Ver la demo</a></div>
+    </div>
+  </div>
+  <div class="grid3" style="grid-template-columns:1fr;margin-top:16px">
+    <div class="card">
+      <span class="tag" style="background:var(--deep);color:var(--on-deep)">Disponible</span>
+      <h3>Reseñas de Google, respondidas en minutos</h3>
+      <p>Cada reseña nueva recibe una respuesta redactada con el tono de tu negocio, y tú decides cómo se publica.</p>
+      <ul class="ticks">
+        <li>Aprobación con un toque, o publicación automática en reseñas de 4 y 5 estrellas</li>
+        <li>Las de 1 a 3 estrellas siempre te llegan para que las apruebes tú</li>
+        <li>Avisos por WhatsApp o email, con un resumen de lo respondido</li>
+        <li>Cuidado con la privacidad: sin datos de salud ni confirmar que la persona sea paciente o cliente</li>
+      </ul>
+      <div class="actions" style="margin-top:14px"><a class="btn cta" href="#contacto">Reserva tu demostración gratuita</a><a class="btn line" href="https://claude.ai/artifact/1evL6KZzzNBdi2hrByZLRT" target="_blank" rel="noopener">Ver la demo</a></div>
+    </div>
+  </div>
+  <h3 style="margin:34px 0 0;font-family:Georgia,serif">En desarrollo: lo que viene después</h3>
+  <p class="note" style="margin-top:6px">Si alguno te interesa, cuéntamelo en la demostración y lo tendré en cuenta.</p>
+  <div class="svc">
+    <div class="card"><span class="ic">📅</span><span class="tag">Próximamente</span><h3>Agendador de llamadas</h3><p>Que tus clientes reserven una llamada contigo o con tu equipo sin intercambiar mensajes, con recordatorios automáticos.</p></div>
+    <div class="card"><span class="ic">📞</span><span class="tag">Próximamente</span><h3>Llamadas perdidas bajo control</h3><p>Cuando no puedes coger el teléfono, el cliente recibe un mensaje y tú recibes un resumen de lo que necesitaba.</p></div>
+    <div class="card"><span class="ic">🎓</span><span class="tag">Próximamente</span><h3>Formación para tu equipo</h3><p>Sesiones prácticas y sin jerga para que tu equipo use la inteligencia artificial en el día a día con tranquilidad.</p></div>
+  </div>
+</div></section>
+
+<section id="clinicas" class="clin"><div class="wrap">
+  <div class="two">
+    <div>
+      <span class="eyebrow">Para clínicas dentales y de fisioterapia</span>
+      <h2>Lucía, la asistente de WhatsApp de tu clínica</h2>
+      <p class="lead" style="font-size:1rem">Atiende a tus pacientes con calidez y rapidez, y deja a recepción tiempo para lo que de verdad importa.</p>
+      <ul class="ticks">
+        <li>Responde en segundos, las 24 horas, dudas sobre tratamientos, horarios, ubicación y precios orientativos</li>
+        <li>Agenda, cambia y cancela citas en la agenda de la clínica</li>
+        <li>Envía recordatorios con botones para confirmar o modificar la cita</li>
+        <li>Avisa a recepción en urgencias o cuando el paciente pide hablar con una persona</li>
+        <li>Reactiva pacientes, por ejemplo con la revisión periódica</li>
+        <li>No da diagnósticos ni inventa precios: si no sabe, deriva a una persona</li>
+      </ul>
+      <div class="actions"><a class="btn gold cta" href="#contacto">Reserva tu demostración gratuita de 15 minutos</a><a class="btn line" href="https://claude.ai/artifact/QBYhkqBKRT4Kxdqb7uPkYD" target="_blank" rel="noopener">Probar la demo del chat</a></div>
+    </div>
+    <div class="chat" aria-label="Ejemplo de conversación">
+      <div class="h"><i>L</i>Lucía · Clínica</div>
+      <div class="b p">Hola, ¿tenéis hueco esta semana para una limpieza?</div>
+      <div class="b l">¡Hola! Sí, tenemos huecos el jueves a las 10:30 y a las 17:00. ¿Cuál te viene mejor?</div>
+      <div class="b p">A las 17:00</div>
+      <div class="b l">Perfecto, te dejo la cita reservada. Te enviaré un recordatorio el día antes.</div>
+    </div>
+  </div>
+  <h2 style="margin-top:44px">Preguntas frecuentes</h2>
+  <details><summary>¿El asistente da diagnósticos?</summary><p>No. No da diagnósticos ni consejos médicos. Si el paciente consulta algo clínico, lo deriva a una persona de la clínica.</p></details>
+  <details><summary>¿Y si no sabe responder o hay una urgencia?</summary><p>No inventa. Avisa a recepción y pasa la conversación a una persona.</p></details>
+  <details><summary>¿Quién es el dueño del número de WhatsApp y de los datos?</summary><p>La clínica. El número y los datos de los pacientes son siempre tuyos, y firmamos un contrato de encargado de tratamiento de datos conforme al RGPD.</p></details>
+  <details><summary>¿Cuánto se tarda en ponerlo en marcha?</summary><p>Entre 3 días y 2 semanas, según tu situación con WhatsApp: número nuevo, WhatsApp Business o WhatsApp normal.</p></details>
+  <details><summary>¿Qué pasa si quiero pausarlo o darlo de baja?</summary><p>El servicio se puede pausar o dar de baja según lo acordado en el contrato.</p></details>
+  <details><summary>¿Cuánto cuesta?</summary><p>Depende de tu clínica. Tras la demostración gratuita te envío una propuesta por escrito, clara y sin sorpresas.</p></details>
+  <p class="note">Cada clínica es distinta, y los resultados dependen de cada caso.</p>
+</div></section>
+
+<section id="como-trabajamos"><div class="wrap">
+  <span class="eyebrow">Cómo trabajamos</span>
+  <h2>Cinco pasos, sin sorpresas</h2>
+  <ol class="steps">
+    <li><b>Demostración gratuita de 15 minutos</b>Te enseño el asistente ya configurado con los datos de tu negocio.</li>
+    <li><b>Propuesta por escrito</b>Te envío lo que haremos, cómo y cuándo, para que lo valores con calma.</li>
+    <li><b>Checklist de puesta en marcha</b>Una lista de pasos adaptada a tu situación con WhatsApp: número nuevo, WhatsApp Business o WhatsApp normal.</li>
+    <li><b>Configuración, pruebas y activación</b>Entre 3 días y 2 semanas, según cada caso. Lo probamos juntos antes de activarlo.</li>
+    <li><b>Revisión de resultados a los 30 días</b>Revisamos cómo ha ido y ajustamos lo que haga falta.</li>
+  </ol>
+</div></section>
+
+<section id="sobre-mi" class="band"><div class="wrap">
+  <div class="two">
+    <div>
+      <span class="eyebrow">Sobre mí</span>
+      <h2>Una persona de confianza, no una empresa lejana</h2>
+      <p class="lead" style="font-size:1rem">Soy David Garcia, consultor de inteligencia artificial. Ayudo a que los negocios pequeños atiendan mejor a sus clientes sin perder horas en tareas repetitivas: lo ordeno, lo automatizo y me encargo de que funcione. Trabajas conmigo directamente, sin intermediarios ni jerga, y tus datos siempre son tuyos.</p>
+      <ul class="ticks"><li>Trato directo conmigo, de principio a fin</li><li>Explico todo en lenguaje claro, sin jerga</li><li>Los datos y el número de WhatsApp son siempre tuyos</li><li>No prometo milagros: prometo transparencia y trabajo bien hecho</li></ul>
+    </div>
+    <div class="card"><h3>¿Te da respeto la tecnología?</h3><p>Es normal. Por eso empezamos con una llamada corta, sin compromiso, y avanzamos solo si te da tranquilidad.</p></div>
+  </div>
+</div></section>
+
+<section id="contacto"><div class="wrap">
+  <div class="two">
+    <div>
+      <span class="eyebrow">Contacto</span>
+      <h2>Reserva tu demostración gratuita de 15 minutos</h2>
+      <p class="lead" style="font-size:1rem">Cuéntame brevemente tu negocio y te propongo una cita. También puedes elegir directamente un hueco en el calendario.</p>
+      <div class="actions"><a class="btn gold" id="cal" href="#contacto">Elegir hueco en el calendario</a></div>
+    </div>
+    <form id="f" novalidate>
+      <label for="n">Nombre</label><input id="n" autocomplete="name" required>
+      <label for="e">Negocio o clínica</label><input id="e" autocomplete="organization">
+      <label for="c">Email o teléfono</label><input id="c" required>
+      <label for="m">¿Quieres contarme algo? (opcional)</label><textarea id="m"></textarea>
+      <label class="chk"><input type="checkbox" id="p" required> He leído la <a href="#legal">política de privacidad</a> y acepto que usen mis datos para responder a mi solicitud.</label>
+      <button class="btn gold" type="submit" style="width:100%;margin-top:16px">Enviar</button>
+      <div class="msg" id="msg"></div>
+    </form>
+  </div>
+</div></section>
+
+<section id="legal" class="band"><div class="wrap">
+  <span class="eyebrow">Legal</span>
+  <h2>Aviso legal, privacidad y cookies</h2>
+  <p class="note" style="margin-top:0">Borrador orientativo. Completa los datos marcados y revísalo con un gestor o abogado antes de publicar.</p>
+  <details><summary>Aviso legal</summary><p>Titular: David Garcia · NIF: <span class="pend">[NIF]</span> · Domicilio: <span class="pend">[Dirección]</span> · Email: <span class="pend">[email de contacto]</span>. Esta web ofrece información sobre servicios de consultoría de inteligencia artificial.</p></details>
+  <details><summary>Política de privacidad</summary><p>Responsable: David Garcia (NIF <span class="pend">[NIF]</span>). Finalidad: atender las solicitudes enviadas mediante el formulario. Base legal: tu consentimiento. Conservación: el tiempo necesario para atender tu solicitud. Derechos: acceso, rectificación, supresión, oposición, limitación y portabilidad, escribiendo a <span class="pend">[email]</span>. Puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p></details>
+  <details><summary>Política de cookies</summary><p><span class="pend">[Confirmar según las herramientas que se instalen]</span> Esta web no usa cookies publicitarias. Si más adelante se añade analítica u otras herramientas, se actualizará esta información y se solicitará el consentimiento cuando corresponda.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="y"></span> Vantiq Consulting · <a href="#legal">Aviso legal, privacidad y cookies</a></div></footer>
+
+<script>
+// ⚙️ CONFIGURACIÓN
+const CALENDAR_URL = "";   // Enlace de tu calendario (Calendly, Cal.com...)
+const CONTACT_EMAIL = "";  // Email donde recibir los mensajes del formulario
+const FORM_URL = "";       // (Opcional) receptor del formulario, p. ej. Google Apps Script
+
+const $ = id => document.getElementById(id);
+$("y").textContent = new Date().getFullYear();
+if(CALENDAR_URL){
+  $("cal").href = CALENDAR_URL; $("cal").target = "_blank"; $("cal").rel = "noopener";
+  document.querySelectorAll(".cta").forEach(a => { a.href = CALENDAR_URL; a.target = "_blank"; a.rel = "noopener"; });
+}
+$("f").addEventListener("submit", async e => {
+  e.preventDefault();
+  const n=$("n").value.trim(), c=$("c").value.trim(), m=$("m").value.trim(), e2=$("e").value.trim();
+  const msg=$("msg"); msg.style.display="block"; msg.className="msg";
+  if(!n || !c || !$("p").checked){ msg.textContent="Completa tu nombre, un email o teléfono y acepta la política de privacidad."; return; }
+  const body = `Nombre: ${n}\nNegocio: ${e2||"—"}\nContacto: ${c}\nMensaje: ${m||"—"}`;
+  if(FORM_URL){
+    try { await fetch(FORM_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({nombre:n,negocio:e2,contacto:c,mensaje:m})});
+      msg.className="msg ok"; msg.textContent="¡Gracias! Te responderé lo antes posible."; $("f").reset(); } catch(_){ msg.textContent="No se pudo enviar. Inténtalo de nuevo más tarde."; }
+  } else if(CONTACT_EMAIL){
+    location.href = "mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("Solicitud de demostración")+"&body="+encodeURIComponent(body);
+  } else { msg.textContent="El formulario aún no está conectado."; }
+});
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
