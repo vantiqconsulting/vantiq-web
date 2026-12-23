@@ -52,10 +52,10 @@ footer a{color:var(--gold)}
 <footer><div class="wrap">David García · Vantiq Consulting · <a href="https://vantiqconsulting.com/">vantiqconsulting.com</a> · <a href="mailto:info@vantiqconsulting.com">info@vantiqconsulting.com</a></div></footer>
 <script>
 // URL de inserción del vídeo (YouTube no listado, Loom, Vimeo...). Si se deja vacía, se muestra el aviso.
-const VIDEO_EMBED = "";
+const VIDEO_EMBED = "/lfxctncsbp.mp4";
 if (VIDEO_EMBED) {
   const v = document.getElementById("video");
-  v.innerHTML = '<iframe src="' + VIDEO_EMBED + '" title="Vídeo para DM Dental" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
+  v.innerHTML = '<video controls playsinline preload="metadata" src="' + VIDEO_EMBED + '" style="width:100%;height:100%;border-radius:12px;background:#000"></video>';
 }
 </script>
 </body>
