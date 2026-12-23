@@ -95,6 +95,17 @@ textarea{min-height:110px;resize:vertical}
 footer{background:var(--deep);color:var(--on-deep);padding:34px 0;font-size:.9rem}
 footer a{color:var(--gold)}
 .pend{background:#fff3cd;color:#5c4400;padding:0 4px;border-radius:4px}
+
+/* Ventana de demo */
+dialog.demo{border:0;padding:0;border-radius:18px;width:min(460px,94vw);max-height:94vh;background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.45);overflow:hidden}
+dialog.demo::backdrop{background:rgba(8,24,20,.65)}
+.demo-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px 10px 16px;border-bottom:1px solid var(--line)}
+.demo-bar b{font:600 .95rem system-ui,sans-serif}
+.demo-x{background:transparent;border:1px solid var(--line);border-radius:10px;min-width:44px;min-height:44px;font-size:1.2rem;color:var(--ink);cursor:pointer}
+.demo-x:focus-visible,.demo-foot .btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.demo iframe{display:block;width:100%;height:min(66vh,620px);border:0;background:var(--bg)}
+.demo-foot{padding:12px;text-align:center;border-top:1px solid var(--line)}
+.demo-foot .btn{width:100%;padding:12px 18px}
 </style>
 </head>
 <body>
@@ -143,7 +154,7 @@ footer a{color:var(--gold)}
       <h3>Asistente de WhatsApp para atención al cliente</h3>
       <p>Un asistente que responde en segundos, a cualquier hora, y que se coordina con tu agenda y con tu equipo. Pensado primero para clínicas y negocios con citas.</p>
       <ul class="ticks"><li>Responde dudas frecuentes con la información de tu negocio</li><li>Gestiona citas: agendar, cambiar y cancelar</li><li>Avisa a una persona cuando hace falta</li></ul>
-      <div class="actions" style="margin-top:14px"><a class="btn" href="#clinicas">Ver el servicio para clínicas</a><a class="btn line" href="https://claude.ai/artifact/QBYhkqBKRT4Kxdqb7uPkYD" target="_blank" rel="noopener">Ver la demo</a></div>
+      <div class="actions" style="margin-top:14px"><a class="btn" href="#clinicas">Ver el servicio para clínicas</a><a class="btn line" href="demo-asistente.html" data-demo="demo-asistente.html" data-title="Demo del asistente de WhatsApp">Ver la demo</a></div>
     </div>
   </div>
   <div class="grid3" style="grid-template-columns:1fr;margin-top:16px">
@@ -157,7 +168,7 @@ footer a{color:var(--gold)}
         <li>Avisos por WhatsApp o email, con un resumen de lo respondido</li>
         <li>Cuidado con la privacidad: sin datos de salud ni confirmar que la persona sea paciente o cliente</li>
       </ul>
-      <div class="actions" style="margin-top:14px"><a class="btn cta" href="#contacto">Reserva tu demostración gratuita</a><a class="btn line" href="https://claude.ai/artifact/1evL6KZzzNBdi2hrByZLRT" target="_blank" rel="noopener">Ver la demo</a></div>
+      <div class="actions" style="margin-top:14px"><a class="btn cta" href="#contacto">Reserva tu demostración gratuita</a><a class="btn line" href="demo-resenas.html" data-demo="demo-resenas.html" data-title="Demo de respuestas a reseñas">Ver la demo</a></div>
     </div>
   </div>
   <h3 style="margin:34px 0 0;font-family:Georgia,serif">En desarrollo: lo que viene después</h3>
@@ -183,7 +194,7 @@ footer a{color:var(--gold)}
         <li>Reactiva pacientes, por ejemplo con la revisión periódica</li>
         <li>No da diagnósticos ni inventa precios: si no sabe, deriva a una persona</li>
       </ul>
-      <div class="actions"><a class="btn gold cta" href="#contacto">Reserva tu demostración gratuita de 15 minutos</a><a class="btn line" href="https://claude.ai/artifact/QBYhkqBKRT4Kxdqb7uPkYD" target="_blank" rel="noopener">Probar la demo del chat</a></div>
+      <div class="actions"><a class="btn gold cta" href="#contacto">Reserva tu demostración gratuita de 15 minutos</a><a class="btn line" href="demo-asistente.html" data-demo="demo-asistente.html" data-title="Demo del asistente de WhatsApp">Probar la demo del chat</a></div>
     </div>
     <div class="chat" aria-label="Ejemplo de conversación">
       <div class="h"><i>L</i>Lucía · Clínica</div>
@@ -259,6 +270,11 @@ footer a{color:var(--gold)}
 
 <footer><div class="wrap">© <span id="y"></span> Vantiq Consulting · <a href="#legal">Aviso legal, privacidad y cookies</a></div></footer>
 
+<dialog class="demo" id="demo" aria-labelledby="demoT">
+  <div class="demo-bar"><b id="demoT">Demo</b><button type="button" class="demo-x" id="demoX" aria-label="Cerrar la demo">✕</button></div>
+  <iframe id="demoF" title="Demostración" loading="lazy"></iframe>
+  <div class="demo-foot"><a class="btn gold cta" id="demoCta" href="#contacto">Reserva tu demostración gratuita</a></div>
+</dialog>
 <script>
 // ⚙️ CONFIGURACIÓN
 const CALENDAR_URL = "";   // Enlace de tu calendario (Calendly, Cal.com...)
@@ -284,6 +300,24 @@ $("f").addEventListener("submit", async e => {
     location.href = "mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("Solicitud de demostración")+"&body="+encodeURIComponent(body);
   } else { msg.textContent="El formulario aún no está conectado."; }
 });
+
+// Ventana de demo (dentro de la propia página)
+(function(){
+  const d=$("demo"), f=$("demoF");
+  if(!d || typeof d.showModal!=="function") return;   // sin soporte: el enlace abre la demo en su propia página
+  document.querySelectorAll("a[data-demo]").forEach(a=>a.addEventListener("click",e=>{
+    e.preventDefault();
+    $("demoT").textContent=a.dataset.title||"Demo";
+    f.title=a.dataset.title||"Demostración";
+    f.src=a.dataset.demo;
+    d.showModal();
+  }));
+  const close=()=>{ if(d.open) d.close(); };
+  d.addEventListener("close",()=>{ f.src="about:blank"; });
+  $("demoX").addEventListener("click",close);
+  d.addEventListener("click",e=>{ if(e.target===d) close(); });   // clic fuera
+  $("demoCta").addEventListener("click",close);
+})();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
