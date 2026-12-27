@@ -3,322 +3,424 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Vantiq Consulting · Automatiza tu atención al cliente con IA</title>
-<meta name="claude:search" content="Web de una consultoría de inteligencia artificial. Presenta un asistente de WhatsApp para atención al cliente de clínicas dentales y de fisioterapia, cómo se trabaja en cinco pasos, preguntas frecuentes y un formulario para reservar una demostración gratuita. Diseño cálido en crema, verde petróleo y dorado, con titulares en serif. También: landing page, página de servicios, consultora de automatización.">
-<meta name="description" content="Consultoría de inteligencia artificial: ordeno y automatizo la atención al cliente de negocios pequeños, con trato directo y sin jerga.">
+<title>Vantiq Consulting · Asistentes de IA para que ningún cliente se quede sin respuesta</title>
+<meta name="description" content="Asistente de WhatsApp con IA, respuestas automáticas a reseñas de Google y automatizaciones a medida para negocios. Demo gratuita de 15 minutos y trato directo con David.">
+<link rel="canonical" href="https://vantiqconsulting.com/">
+<meta name="theme-color" content="#072a35">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Vantiq Consulting">
+<meta property="og:title" content="Que ningún cliente se quede sin respuesta">
+<meta property="og:description" content="Asistentes de IA para WhatsApp, reseñas de Google y tareas repetitivas de tu negocio. Demo gratuita de 15 minutos.">
+<meta property="og:url" content="https://vantiqconsulting.com/">
+<meta property="og:image" content="https://vantiqconsulting.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23072a35'/%3E%3Cpath d='M14 18l18 30 18-30' fill='none' stroke='%232d7ff9' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Vantiq Consulting","url":"https://vantiqconsulting.com/","email":"info@vantiqconsulting.com","description":"Consultoría de inteligencia artificial: asistentes de WhatsApp, respuestas a reseñas de Google y automatizaciones a medida para negocios.","founder":{"@type":"Person","name":"David Garcia"},"inLanguage":"es"}</script>
 <style>
+@font-face{font-family:"Space Grotesk";font-weight:500;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/files/space-grotesk-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5/files/space-grotesk-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/inter@5/files/inter-latin-600-normal.woff2) format("woff2")}
 :root{
-  --bg:#fbf3e8; --card:#ffffff; --ink:#16302b; --muted:#5a6b65; --line:#eadfcc;
-  --deep:#0f4a40; --teal:#1f7a63; --gold:#c9a24b; --soft:#f2e7d3; --on-deep:#fbf3e8;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+--paper:#f5f6f2; --white:#fff; --ink:#0d2a31; --muted:#4d636a; --line:#d9dfdb;
+--night:#072a35; --night2:#0b3c49; --on-night:#eaf2f4; --on-night-muted:#a9c3ca;
+--blue:#1d6ff2; --blue-soft:#8fbcff; --ok:#16875f;
+--head:"Space Grotesk",system-ui,sans-serif; --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){--bg:#0e1f1b;--card:#14302a;--ink:#f3ead9;--muted:#b4c4bc;--line:#24453c;--soft:#1a3a33;--deep:#0b3a32;color-scheme:dark}
-}
-:root[data-theme="dark"]{--bg:#0e1f1b;--card:#14302a;--ink:#f3ead9;--muted:#b4c4bc;--line:#24453c;--soft:#1a3a33;--deep:#0b3a32;color-scheme:dark}
-html{scroll-padding-top:84px;scroll-behavior:smooth}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
-h1,h2,h3,.brand{font-family:Georgia,"Times New Roman",serif;line-height:1.2}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-a{color:var(--teal)}
-.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
-.brand{font-size:1.25rem;font-weight:700;color:var(--deep);text-decoration:none;margin-right:auto}
-.brand b{color:var(--gold)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .brand{color:var(--ink)}}
-nav{display:flex;gap:16px;font-size:.92rem;overflow-x:auto;white-space:nowrap}
-nav a{color:var(--ink);text-decoration:none;opacity:.85} nav a:hover{opacity:1;color:var(--teal)}
-@media(max-width:820px){nav{order:3;width:100%;padding-bottom:2px}}
-.btn{display:inline-block;background:var(--deep);color:var(--on-deep);border:0;border-radius:12px;padding:14px 26px;font:600 1rem system-ui,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
-.btn:hover{filter:brightness(1.15)}
-.btn.gold{background:var(--gold);color:#1d2a26}
-.btn.small{padding:9px 16px;font-size:.88rem}
-.btn.line{background:transparent;color:var(--deep);border:2px solid var(--deep)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.line{color:var(--ink);border-color:var(--ink)} :root:not([data-theme="light"]) .btn:not(.gold):not(.line){background:var(--teal);color:#fff}}
-section{padding:64px 0}
-.eyebrow{color:#8a6a1f;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .eyebrow{color:var(--gold)}}
-h1{font-size:clamp(2rem,6vw,3.2rem);margin:10px 0 16px;color:var(--deep)}
-h2{font-size:clamp(1.6rem,4.5vw,2.2rem);margin:6px 0 12px;color:var(--deep)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) h1,:root:not([data-theme="light"]) h2{color:var(--ink)}}
-.lead{font-size:1.12rem;color:var(--muted);max-width:640px}
-.hero{padding:56px 0 40px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.note{font-size:.85rem;color:var(--muted);margin-top:12px}
-.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:34px}
-.trust div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:.92rem}
-.trust b{display:block;font-family:Georgia,serif;color:var(--teal);margin-bottom:2px}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.card h3{margin:0 0 6px;font-size:1.15rem;color:var(--deep)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .card h3{color:var(--ink)}}
-.card p{margin:0;color:var(--muted);font-size:.96rem}
-.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1d2a26;font-weight:700;margin-bottom:10px}
-.band{background:var(--soft)}
-.ticks{list-style:none;padding:0;margin:14px 0}
-.ticks li{padding:5px 0 5px 28px;position:relative}
-.ticks li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
-.soon{border:2px dashed var(--line);background:transparent}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px}
-.svc .card{border-style:dashed;background:transparent}
-.svc .ic{font-size:1.6rem;display:block;margin-bottom:6px}
-.tag{display:inline-block;background:var(--soft);color:#6b5217;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:8px}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tag{color:var(--gold)}}
-.two{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
-@media(max-width:820px){.two{grid-template-columns:1fr}}
-.wide{grid-column:span 2}
-@media(max-width:640px){.wide{grid-column:auto}}
-.clin{background-color:var(--soft);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%231f7a63' stroke-opacity='.12' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 18c-6 0-9 5-8 11s3 14 6 14 2-8 6-8 3 8 6 8 5-8 6-14-2-11-8-11c-4 0-5 2-7 2s-3-2-7-2z'/%3E%3Cpath d='M58 66q11 11 22 0'/%3E%3C/g%3E%3C/svg%3E")}
-.chat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;max-width:380px;margin:0 auto}
-.chat .h{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px;font-weight:600}
-.chat .h i{width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-style:normal;font-family:Georgia,serif}
-.b{max-width:85%;padding:9px 13px;border-radius:14px;margin:7px 0;font-size:.92rem}
-.b.p{background:var(--soft);margin-left:auto;border-bottom-right-radius:4px}
-.b.l{background:var(--teal);color:#fff;border-bottom-left-radius:4px}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
-summary{cursor:pointer;font-weight:600}
-details p{color:var(--muted);margin:8px 0 0}
-.steps{counter-reset:s;list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
-.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 64px;position:relative}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1d2a26;font-weight:700;display:grid;place-items:center}
-.steps b{display:block}
-form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
-label{display:block;font-weight:600;margin:14px 0 6px;font-size:.92rem}
-input,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit}
-input:focus,textarea:focus{outline:2px solid var(--gold);border-color:transparent}
-textarea{min-height:110px;resize:vertical}
-.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.88rem;color:var(--muted)}
-.chk input{width:auto;margin-top:4px}
-.msg{display:none;margin-top:10px;font-size:.9rem;color:#b23b3b}
-.msg.ok{color:var(--teal)}
-footer{background:var(--deep);color:var(--on-deep);padding:34px 0;font-size:.9rem}
-footer a{color:var(--gold)}
-.pend{background:#fff3cd;color:#5c4400;padding:0 4px;border-radius:4px}
-
-/* Ventana de demo */
-dialog.demo{border:0;padding:0;border-radius:18px;width:min(460px,94vw);max-height:94vh;background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.45);overflow:hidden}
-dialog.demo::backdrop{background:rgba(8,24,20,.65)}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{max-width:100%}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue-soft);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.02em;line-height:1.08;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font:600 .78rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.dark .eyebrow{color:var(--blue-soft)}
+h2{font-size:clamp(1.9rem,4.6vw,3rem);margin-top:14px}
+.lead{font-size:1.2rem;color:var(--muted);max-width:34em}
+.dark .lead{color:var(--on-night-muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:10px;background:var(--blue);color:#fff;font:600 1rem var(--body);text-decoration:none;border:2px solid var(--blue);cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:#1559c9;border-color:#1559c9;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn.ghost:hover{background:rgba(127,160,170,.15);transform:none}
+.btn.sm{min-height:44px;padding:8px 18px;font-size:.95rem}
+.arrow{transition:transform .15s}.btn:hover .arrow,.more:hover .arrow{transform:translateX(3px)}
+.top{position:sticky;top:0;z-index:20;background:rgba(7,42,53,.94);backdrop-filter:blur(10px);color:var(--on-night)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.brand{font:700 1.3rem var(--head);letter-spacing:-.03em;color:#fff;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.brand svg{width:26px;height:26px}
+.brand span{font-weight:500;color:var(--on-night-muted)}
+nav{display:flex;gap:26px}
+nav a{color:var(--on-night);text-decoration:none;font-size:.95rem;opacity:.85;padding:10px 0}
+nav a:hover{opacity:1;color:var(--blue-soft)}
+@media(max-width:860px){nav{display:none}.brand span{display:none}}
+.dark{background:var(--night);color:var(--on-night)}
+.hero{padding:72px 0 88px;background:radial-gradient(900px 480px at 85% 0%,#0f5366 0%,transparent 65%),var(--night)}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,6.2vw,4.4rem);margin:16px 0 22px;color:#fff}
+.hero h1 em{font-style:normal;color:var(--blue-soft)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .btn.ghost{color:var(--on-night)}
+.proof{list-style:none;margin:36px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:.92rem;color:var(--on-night-muted)}
+.proof li{display:flex;align-items:center;gap:8px}
+.proof svg{width:16px;height:16px;flex:none;color:var(--blue-soft)}
+.phone{width:min(340px,100%);margin:0 auto;background:#e6ded3;border-radius:34px;border:9px solid #0d1f25;box-shadow:0 40px 80px rgba(0,0,0,.45);overflow:hidden;color:#10272d}
+.phone .bar{background:#0b6b57;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:11px;font-weight:600;font-size:.95rem}
+.phone .av{width:34px;height:34px;border-radius:50%;background:#fff;color:#0b6b57;display:grid;place-items:center;font:700 1rem var(--head)}
+.phone .bar small{display:block;font-weight:400;opacity:.8;font-size:.72rem}
+.phone .msgs{padding:16px 12px 22px;min-height:370px;display:flex;flex-direction:column;gap:9px}
+.m{max-width:84%;padding:9px 12px;border-radius:12px;font-size:.88rem;line-height:1.4;opacity:0;transform:translateY(8px);animation:in .5s forwards}
+.m.c{background:#fff;align-self:flex-start;border-top-left-radius:3px}
+.m.a{background:#d6f5c6;align-self:flex-end;border-top-right-radius:3px}
+.m i{display:block;font-style:normal;font-size:.66rem;font-weight:700;color:#0b6b57;margin-bottom:2px;letter-spacing:.04em}
+.m:nth-child(1){animation-delay:.6s}.m:nth-child(2){animation-delay:2.2s}.m:nth-child(3){animation-delay:4s}.m:nth-child(4){animation-delay:5.4s}
+@keyframes in{to{opacity:1;transform:none}}
+.phone-note{text-align:center;font-size:.78rem;color:var(--on-night-muted);margin-top:14px}
+@media(max-width:900px){.hero .grid{grid-template-columns:1fr;gap:44px}.hero{padding:48px 0 64px}}
+section{padding:96px 0}
+@media(max-width:700px){section{padding:68px 0}}
+.problem{background:var(--white)}
+.problem .story{font:500 clamp(1.5rem,3.6vw,2.4rem)/1.3 var(--head);letter-spacing:-.015em;max-width:24em;margin:22px 0 0}
+.problem .story b{color:var(--blue)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.three div{padding:24px 28px 8px 0}
+.three div+div{padding-left:28px;border-left:1px solid var(--line)}
+.three h3{font-size:1.2rem;margin-bottom:6px}
+.three p{margin:0;color:var(--muted);font-size:.98rem}
+@media(max-width:760px){.three{grid-template-columns:1fr}.three div,.three div+div{padding:20px 0;border-left:0;border-top:1px solid var(--line)}.three div:first-child{border-top:0}}
+.svc{margin-top:44px;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:80px 1fr 1.25fr;gap:32px;padding:34px 0;border-bottom:1px solid var(--line);align-items:start}
+.row .n{font:500 1rem var(--head);color:var(--muted);padding-top:6px}
+.row h3{font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.tag{display:inline-flex;align-items:center;gap:7px;font:600 .72rem var(--body);letter-spacing:.08em;text-transform:uppercase;margin-top:12px;color:var(--ok)}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.tag.soon{color:var(--muted)}
+.row p{margin:0 0 14px;color:var(--muted)}
+.row ul{margin:0 0 16px;padding-left:1.1em;color:var(--muted);font-size:.98rem}
+.row li{margin:4px 0}
+.more{font-weight:600;text-decoration:none;display:inline-flex;gap:6px;align-items:center;min-height:44px;background:none;border:0;padding:0;font-size:1rem;font-family:inherit;color:var(--blue);cursor:pointer}
+.more:hover{text-decoration:underline}
+.soonlist{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
+.soonlist li{border:1px dashed #9fb0b4;border-radius:999px;padding:8px 16px;font-size:.92rem;color:var(--muted)}
+@media(max-width:860px){.row{grid-template-columns:1fr;gap:10px;padding:28px 0}.row .n{padding:0}}
+.clin{background:var(--night2);color:var(--on-night)}
+.clin .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px}
+.clin dl{margin:0}
+.clin dt{font:700 1.1rem var(--head);margin-top:22px;color:#fff}
+.clin dt:first-child{margin-top:0}
+.clin dd{margin:4px 0 0;color:var(--on-night-muted);font-size:1rem}
+.clin .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.clin .btn.ghost{color:var(--on-night)}
+@media(max-width:820px){.clin .cols{grid-template-columns:1fr;gap:28px}}
+.steps{list-style:none;margin:46px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:22px;counter-reset:s}
+.steps li{position:relative;padding-top:48px;font-size:.96rem;color:var(--muted)}
+.steps li::before{counter-increment:s;content:"0" counter(s);position:absolute;top:0;left:0;font:500 1.6rem var(--head);color:var(--blue)}
+.steps li::after{content:"";position:absolute;top:17px;left:42px;right:-14px;height:1px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps b{display:block;color:var(--ink);font:700 1.05rem var(--head);margin-bottom:6px;letter-spacing:-.01em}
+@media(max-width:960px){.steps{grid-template-columns:1fr;gap:0}.steps li{padding:0 0 26px 62px}.steps li::after{top:36px;bottom:0;left:18px;right:auto;width:1px;height:auto}.steps li::before{font-size:1.3rem}}
+.about{background:var(--white)}
+.about .cols{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.about p{color:var(--muted);margin:0 0 16px}
+.about blockquote{margin:0;font:500 clamp(1.5rem,3vw,2.1rem)/1.25 var(--head);letter-spacing:-.015em;padding-left:20px;border-left:4px solid var(--blue)}
+.about ul{list-style:none;margin:22px 0 0;padding:0}
+.about li{padding:8px 0 8px 30px;position:relative}
+.about li::before{content:"";position:absolute;left:0;top:15px;width:16px;height:9px;border-left:3px solid var(--ok);border-bottom:3px solid var(--ok);transform:rotate(-45deg)}
+@media(max-width:820px){.about .cols{grid-template-columns:1fr;gap:30px}}
+.faq{max-width:760px;margin-top:34px}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:700 1.1rem var(--head);padding:16px 36px 16px 0;list-style:none;position:relative;letter-spacing:-.01em}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:1.6rem;font-weight:500;color:var(--blue);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 18px;color:var(--muted);max-width:40em}
+.contact{background:radial-gradient(800px 400px at 0% 100%,#0f5366 0%,transparent 60%),var(--night)}
+.contact .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact h2{color:#fff}
+.way{margin-top:30px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.way a.mail{color:#fff;font:700 1.25rem var(--head);overflow-wrap:anywhere}
+.way small{color:var(--on-night-muted);display:block;font-size:.9rem}
+form{background:var(--white);color:var(--ink);border-radius:18px;padding:30px}
+form h3{font-size:1.35rem;margin-bottom:4px}
+form .hint{margin:0 0 6px;color:var(--muted);font-size:.95rem}
+label{display:block;font-weight:600;margin:16px 0 6px;font-size:.92rem}
+label small{font-weight:400;color:var(--muted)}
+input,textarea{width:100%;padding:13px 14px;border:1.5px solid #b9c5c4;border-radius:10px;background:#fff;color:var(--ink);font:inherit;min-height:48px}
+textarea{min-height:96px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid var(--blue-soft);border-color:var(--blue)}
+.chk{display:flex;gap:11px;align-items:flex-start;font-weight:400;font-size:.88rem;color:var(--muted);line-height:1.5}
+.chk input{width:22px;height:22px;min-height:0;margin:1px 0 0;flex:none}
+form .btn{width:100%;margin-top:20px}
+.msg{display:none;margin-top:12px;font-size:.92rem;color:#b3261e}
+.msg.ok{color:var(--ok)}
+.err{border-color:#b3261e}
+@media(max-width:820px){.contact .cols{grid-template-columns:1fr;gap:36px}}
+.legal{padding:56px 0;background:var(--paper)}
+.legal h2{font-size:1.5rem}
+.legal .pend{background:#fff3cd;color:#5c4400;padding:0 4px;border-radius:4px}
+footer{background:#051f27;color:var(--on-night-muted);padding:30px 0 34px;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{color:var(--on-night)}
+.mbar{display:none}
+@media(max-width:860px){
+body{padding-bottom:78px}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(7,42,53,.97);border-top:1px solid #1d4a58;transition:transform .25s}
+.mbar.hide{transform:translateY(110%)}
+.mbar .btn{width:100%}
+}
+dialog.demo{border:0;padding:0;border-radius:18px;width:min(460px,94vw);max-height:94vh;background:#fff;color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.5);overflow:hidden}
+dialog.demo::backdrop{background:rgba(3,18,23,.7)}
 .demo-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px 10px 16px;border-bottom:1px solid var(--line)}
-.demo-bar b{font:600 .95rem system-ui,sans-serif}
+.demo-bar b{font:700 1rem var(--head)}
 .demo-x{background:transparent;border:1px solid var(--line);border-radius:10px;min-width:44px;min-height:44px;font-size:1.2rem;color:var(--ink);cursor:pointer}
-.demo-x:focus-visible,.demo-foot .btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.demo iframe{display:block;width:100%;height:min(66vh,620px);border:0;background:var(--bg)}
-.demo-foot{padding:12px;text-align:center;border-top:1px solid var(--line)}
-.demo-foot .btn{width:100%;padding:12px 18px}
+.demo iframe{display:block;width:100%;height:min(66vh,620px);border:0;background:var(--paper)}
+.demo-foot{padding:12px;border-top:1px solid var(--line)}
+.demo-foot .btn{width:100%}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.m{opacity:1;transform:none;animation:none}
+.btn,.arrow,summary::after{transition:none}
+}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap">
-  <a class="brand" href="#inicio">Vantiq<b>.</b> Consulting</a>
-  <nav>
-    <a href="#servicios">Servicios</a><a href="#clinicas">Clínicas</a><a href="#como-trabajamos">Cómo trabajamos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
-  </nav>
-  <a class="btn small gold cta" href="#contacto">Reserva tu demostración</a>
-</div></div>
-
+<header class="top"><div class="wrap">
+<a class="brand" href="#inicio" aria-label="Vantiq Consulting, inicio"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 14l22 36 22-36" fill="none" stroke="#2d7ff9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>Vantiq <span>Consulting</span></a>
+<nav aria-label="Principal">
+<a href="#servicios">Servicios</a><a href="#clinicas">Clínicas</a><a href="#como-trabajo">Cómo trabajo</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
+</nav>
+<a class="btn sm cta" href="#contacto">Reservar demo</a>
+</div></header>
 <main id="inicio">
-<section class="hero"><div class="wrap">
-  <span class="eyebrow">Consultoría de IA</span>
-  <h1>Tu atención al cliente, ordenada y atendida a cualquier hora</h1>
-  <p class="lead">Ayudo a negocios pequeños a ordenar y automatizar su atención al cliente y sus procesos con inteligencia artificial. Con trato directo, sin jerga técnica y sin complicarte la vida.</p>
-  <div class="actions">
-    <a class="btn gold cta" href="#contacto">Reserva tu demostración gratuita de 15 minutos</a>
-    <a class="btn line" href="#como-trabajamos">Ver cómo trabajamos</a>
-  </div>
-  <p class="note">Sin compromiso. Te enseño el asistente funcionando con los datos de tu negocio.</p>
-  <div class="trust">
-    <div><b>Tus datos son tuyos</b>El número de WhatsApp y los datos de tus pacientes o clientes son de tu negocio.</div>
-    <div><b>Cumplimiento RGPD</b>Contrato de encargado de tratamiento de datos.</div>
-    <div><b>Una persona, no un call center</b>Hablas siempre directamente conmigo.</div>
-    <div><b>Sin ataduras ocultas</b>El servicio se puede pausar o dar de baja según contrato.</div>
-  </div>
+<section class="hero dark"><div class="wrap grid">
+<div>
+<span class="eyebrow">Consultoría de IA para negocios</span>
+<h1>Que ningún cliente se quede <em>sin respuesta.</em></h1>
+<p class="lead">Soy David. Preparo asistentes de IA que contestan por WhatsApp, responden tus reseñas de Google y se llevan lo repetitivo de tu día. Lo montamos juntos y lo pruebas antes de activarlo.</p>
+<div class="actions">
+<a class="btn cta" href="#contacto">Reserva una demo gratuita de 15 minutos <span class="arrow" aria-hidden="true">→</span></a>
+<a class="btn ghost" href="demo-asistente.html" data-demo="demo-asistente.html" data-title="Demo del asistente de WhatsApp">Probar la demo del chat</a>
+</div>
+<ul class="proof" aria-label="Garantías">
+<li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Los datos y el número son tuyos</li>
+<li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Contrato conforme al RGPD</li>
+<li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Hablas siempre conmigo</li>
+</ul>
+</div>
+<div>
+<div class="phone" role="img" aria-label="Ejemplo de conversación: un paciente pide cita a las 22:40 y el asistente la reserva">
+<div class="bar"><div class="av">L</div><div>Clínica Ejemplo<small>asistente · responde en segundos</small></div></div>
+<div class="msgs">
+<div class="m c">Hola, ¿tenéis hueco esta semana para una limpieza? (22:40)</div>
+<div class="m a"><i>ASISTENTE</i>¡Hola! Sí: jueves a las 10:30 o a las 17:00. ¿Cuál te viene mejor?</div>
+<div class="m c">A las 17:00</div>
+<div class="m a"><i>ASISTENTE</i>Reservada. Te escribo el día antes para confirmar.</div>
+</div>
+</div>
+<p class="phone-note">Conversación de ejemplo</p>
+</div>
 </div></section>
-
-<section class="band"><div class="wrap">
-  <span class="eyebrow">Cómo funciona</span>
-  <h2>Tres ideas sencillas</h2>
-  <div class="grid3">
-    <div class="card"><span class="num">1</span><h3>Hablamos 15 minutos</h3><p>Me cuentas cómo atiendes hoy a tus clientes y qué te quita más tiempo.</p></div>
-    <div class="card"><span class="num">2</span><h3>Lo preparo con tus datos</h3><p>Configuro el asistente con la información de tu negocio y lo probamos juntos.</p></div>
-    <div class="card"><span class="num">3</span><h3>Tu equipo gana tranquilidad</h3><p>Lo repetitivo lo atiende el asistente; las personas, lo importante.</p></div>
-  </div>
+<section class="problem"><div class="wrap">
+<span class="eyebrow">El problema</span>
+<p class="story">Son las 22:40. Alguien pregunta si tenéis hueco. Nadie contesta. <b>Por la mañana ya ha reservado en otro sitio.</b></p>
+<div class="three">
+<div><h3>WhatsApp que se acumulan</h3><p>Las mismas preguntas, veinte veces al día: horarios, precios, ubicación, disponibilidad.</p></div>
+<div><h3>Citas que se olvidan</h3><p>Un hueco vacío en la agenda porque nadie recordó la cita al cliente.</p></div>
+<div><h3>Reseñas sin responder</h3><p>Cada una la lee un cliente nuevo antes de decidir si entra o no.</p></div>
+</div>
 </div></section>
-
 <section id="servicios"><div class="wrap">
-  <span class="eyebrow">Servicios</span>
-  <h2>Empezamos por lo que más se nota</h2>
-  <div class="grid3" style="grid-template-columns:1fr">
-    <div class="card">
-      <span class="tag" style="background:var(--deep);color:var(--on-deep)">Disponible</span>
-      <h3>Asistente de WhatsApp para atención al cliente</h3>
-      <p>Un asistente que responde en segundos, a cualquier hora, y que se coordina con tu agenda y con tu equipo. Pensado primero para clínicas y negocios con citas.</p>
-      <ul class="ticks"><li>Responde dudas frecuentes con la información de tu negocio</li><li>Gestiona citas: agendar, cambiar y cancelar</li><li>Avisa a una persona cuando hace falta</li></ul>
-      <div class="actions" style="margin-top:14px"><a class="btn" href="#clinicas">Ver el servicio para clínicas</a><a class="btn line" href="demo-asistente.html" data-demo="demo-asistente.html" data-title="Demo del asistente de WhatsApp">Ver la demo</a></div>
-    </div>
-  </div>
-  <div class="grid3" style="grid-template-columns:1fr;margin-top:16px">
-    <div class="card">
-      <span class="tag" style="background:var(--deep);color:var(--on-deep)">Disponible</span>
-      <h3>Reseñas de Google, respondidas en minutos</h3>
-      <p>Cada reseña nueva recibe una respuesta redactada con el tono de tu negocio, y tú decides cómo se publica.</p>
-      <ul class="ticks">
-        <li>Aprobación con un toque, o publicación automática en reseñas de 4 y 5 estrellas</li>
-        <li>Las de 1 a 3 estrellas siempre te llegan para que las apruebes tú</li>
-        <li>Avisos por WhatsApp o email, con un resumen de lo respondido</li>
-        <li>Cuidado con la privacidad: sin datos de salud ni confirmar que la persona sea paciente o cliente</li>
-      </ul>
-      <div class="actions" style="margin-top:14px"><a class="btn cta" href="#contacto">Reserva tu demostración gratuita</a><a class="btn line" href="demo-resenas.html" data-demo="demo-resenas.html" data-title="Demo de respuestas a reseñas">Ver la demo</a></div>
-    </div>
-  </div>
-  <h3 style="margin:34px 0 0;font-family:Georgia,serif">En desarrollo: lo que viene después</h3>
-  <p class="note" style="margin-top:6px">Si alguno te interesa, cuéntamelo en la demostración y lo tendré en cuenta.</p>
-  <div class="svc">
-    <div class="card"><span class="ic">📅</span><span class="tag">Próximamente</span><h3>Agendador de llamadas</h3><p>Que tus clientes reserven una llamada contigo o con tu equipo sin intercambiar mensajes, con recordatorios automáticos.</p></div>
-    <div class="card"><span class="ic">📞</span><span class="tag">Próximamente</span><h3>Llamadas perdidas bajo control</h3><p>Cuando no puedes coger el teléfono, el cliente recibe un mensaje y tú recibes un resumen de lo que necesitaba.</p></div>
-    <div class="card"><span class="ic">🎓</span><span class="tag">Próximamente</span><h3>Formación para tu equipo</h3><p>Sesiones prácticas y sin jerga para que tu equipo use la inteligencia artificial en el día a día con tranquilidad.</p></div>
-  </div>
+<span class="eyebrow">Servicios</span>
+<h2>Lo que puedo montar para tu negocio</h2>
+<div class="svc">
+<article class="row">
+<div class="n">01</div>
+<div><h3>Asistente de WhatsApp</h3><span class="tag">Disponible</span></div>
+<div>
+<p>Contesta en segundos, a cualquier hora, con la información de tu negocio. Se coordina con tu agenda y avisa a una persona cuando hace falta.</p>
+<ul><li>Resuelve dudas frecuentes</li><li>Agenda, cambia y cancela citas</li><li>Envía recordatorios para confirmar o modificar</li></ul>
+<a class="more" href="demo-asistente.html" data-demo="demo-asistente.html" data-title="Demo del asistente de WhatsApp">Ver la demo <span class="arrow" aria-hidden="true">→</span></a>
+</div>
+</article>
+<article class="row">
+<div class="n">02</div>
+<div><h3>Respondedor de reseñas de Google</h3><span class="tag">Disponible</span></div>
+<div>
+<p>Cada reseña nueva recibe una respuesta con el tono de tu negocio. Tú decides cómo se publica.</p>
+<ul><li>Aprobación con un toque, o automática en reseñas de 4 y 5 estrellas</li><li>Las de 1 a 3 estrellas siempre pasan por ti</li><li>Sin datos de salud ni confirmar que la persona sea cliente</li></ul>
+<a class="more" href="demo-resenas.html" data-demo="demo-resenas.html" data-title="Demo de respuestas a reseñas">Ver la demo <span class="arrow" aria-hidden="true">→</span></a>
+</div>
+</article>
+<article class="row">
+<div class="n">03</div>
+<div><h3>Automatización a medida</h3><span class="tag">Bajo encargo</span></div>
+<div>
+<p>¿Hay una tarea repetitiva que te come la semana? Si se puede automatizar, lo estudiamos juntos y te digo con claridad si merece la pena o no.</p>
+<a class="more" href="#contacto">Cuéntame tu caso <span class="arrow" aria-hidden="true">→</span></a>
+</div>
+</article>
+</div>
+<p style="margin:30px 0 0;color:var(--muted)"><b style="color:var(--ink)">En desarrollo.</b> Si alguno te interesa, dímelo en la demo y lo tendré en cuenta:</p>
+<ul class="soonlist"><li>Agendador de llamadas</li><li>Llamadas perdidas bajo control</li><li>Formación para tu equipo</li></ul>
 </div></section>
-
-<section id="clinicas" class="clin"><div class="wrap">
-  <div class="two">
-    <div>
-      <span class="eyebrow">Para clínicas dentales y de fisioterapia</span>
-      <h2>Lucía, la asistente de WhatsApp de tu clínica</h2>
-      <p class="lead" style="font-size:1rem">Atiende a tus pacientes con calidez y rapidez, y deja a recepción tiempo para lo que de verdad importa.</p>
-      <ul class="ticks">
-        <li>Responde en segundos, las 24 horas, dudas sobre tratamientos, horarios, ubicación y precios orientativos</li>
-        <li>Agenda, cambia y cancela citas en la agenda de la clínica</li>
-        <li>Envía recordatorios con botones para confirmar o modificar la cita</li>
-        <li>Avisa a recepción en urgencias o cuando el paciente pide hablar con una persona</li>
-        <li>Reactiva pacientes, por ejemplo con la revisión periódica</li>
-        <li>No da diagnósticos ni inventa precios: si no sabe, deriva a una persona</li>
-      </ul>
-      <div class="actions"><a class="btn gold cta" href="#contacto">Reserva tu demostración gratuita de 15 minutos</a><a class="btn line" href="demo-asistente.html" data-demo="demo-asistente.html" data-title="Demo del asistente de WhatsApp">Probar la demo del chat</a></div>
-    </div>
-    <div class="chat" aria-label="Ejemplo de conversación">
-      <div class="h"><i>L</i>Lucía · Clínica</div>
-      <div class="b p">Hola, ¿tenéis hueco esta semana para una limpieza?</div>
-      <div class="b l">¡Hola! Sí, tenemos huecos el jueves a las 10:30 y a las 17:00. ¿Cuál te viene mejor?</div>
-      <div class="b p">A las 17:00</div>
-      <div class="b l">Perfecto, te dejo la cita reservada. Te enviaré un recordatorio el día antes.</div>
-    </div>
-  </div>
-  <h2 style="margin-top:44px">Preguntas frecuentes</h2>
-  <details><summary>¿El asistente da diagnósticos?</summary><p>No. No da diagnósticos ni consejos médicos. Si el paciente consulta algo clínico, lo deriva a una persona de la clínica.</p></details>
-  <details><summary>¿Y si no sabe responder o hay una urgencia?</summary><p>No inventa. Avisa a recepción y pasa la conversación a una persona.</p></details>
-  <details><summary>¿Quién es el dueño del número de WhatsApp y de los datos?</summary><p>La clínica. El número y los datos de los pacientes son siempre tuyos, y firmamos un contrato de encargado de tratamiento de datos conforme al RGPD.</p></details>
-  <details><summary>¿Cuánto se tarda en ponerlo en marcha?</summary><p>Entre 3 días y 2 semanas, según tu situación con WhatsApp: número nuevo, WhatsApp Business o WhatsApp normal.</p></details>
-  <details><summary>¿Qué pasa si quiero pausarlo o darlo de baja?</summary><p>El servicio se puede pausar o dar de baja según lo acordado en el contrato.</p></details>
-  <details><summary>¿Cuánto cuesta?</summary><p>Depende de tu clínica. Tras la demostración gratuita te envío una propuesta por escrito, clara y sin sorpresas.</p></details>
-  <p class="note">Cada clínica es distinta, y los resultados dependen de cada caso.</p>
+<section id="clinicas" class="clin dark"><div class="wrap">
+<span class="eyebrow">Un caso concreto</span>
+<h2 style="color:#fff">Clínicas dentales y de fisioterapia</h2>
+<p class="lead">Aquí nació el asistente, con el nombre de Lucía. Atiende a los pacientes con calidez y rapidez, y deja a recepción tiempo para lo que importa.</p>
+<div class="cols">
+<dl>
+<dt>Responde a cualquier hora</dt><dd>Tratamientos, horarios, ubicación y precios orientativos, también festivos y fines de semana.</dd>
+<dt>Gestiona la agenda</dt><dd>Agenda, cambia y cancela citas, y manda recordatorios con botones para confirmar o modificar.</dd>
+<dt>Reactiva pacientes</dt><dd>Por ejemplo, avisando de la revisión periódica.</dd>
+</dl>
+<dl>
+<dt>Avisa a recepción</dt><dd>En urgencias o cuando el paciente pide hablar con una persona, pasa la conversación al equipo.</dd>
+<dt>No da diagnósticos</dt><dd>Si el paciente consulta algo clínico, lo deriva a una persona de la clínica.</dd>
+<dt>No inventa precios</dt><dd>Si no sabe algo, no improvisa: avisa al equipo.</dd>
+</dl>
+</div>
+<div class="actions">
+<a class="btn cta" href="#contacto">Reserva tu demo gratuita <span class="arrow" aria-hidden="true">→</span></a>
+<a class="btn ghost" href="demo-asistente.html" data-demo="demo-asistente.html" data-title="Demo del asistente de WhatsApp">Probar la demo del chat</a>
+</div>
 </div></section>
-
-<section id="como-trabajamos"><div class="wrap">
-  <span class="eyebrow">Cómo trabajamos</span>
-  <h2>Cinco pasos, sin sorpresas</h2>
-  <ol class="steps">
-    <li><b>Demostración gratuita de 15 minutos</b>Te enseño el asistente ya configurado con los datos de tu negocio.</li>
-    <li><b>Propuesta por escrito</b>Te envío lo que haremos, cómo y cuándo, para que lo valores con calma.</li>
-    <li><b>Checklist de puesta en marcha</b>Una lista de pasos adaptada a tu situación con WhatsApp: número nuevo, WhatsApp Business o WhatsApp normal.</li>
-    <li><b>Configuración, pruebas y activación</b>Entre 3 días y 2 semanas, según cada caso. Lo probamos juntos antes de activarlo.</li>
-    <li><b>Revisión de resultados a los 30 días</b>Revisamos cómo ha ido y ajustamos lo que haga falta.</li>
-  </ol>
+<section id="como-trabajo"><div class="wrap">
+<span class="eyebrow">Cómo trabajo</span>
+<h2>Cinco pasos, sin sorpresas</h2>
+<ol class="steps">
+<li><b>Demo gratuita</b>15 minutos. Te enseño el asistente ya configurado con los datos de tu negocio.</li>
+<li><b>Propuesta por escrito</b>Qué haremos, cómo y cuándo, para que lo valores con calma.</li>
+<li><b>Checklist de puesta en marcha</b>Adaptada a tu situación: número nuevo, WhatsApp Business o WhatsApp normal.</li>
+<li><b>Configuración y pruebas</b>Entre 3 días y 2 semanas según el caso. Lo probamos juntos antes de activarlo.</li>
+<li><b>Revisión a los 30 días</b>Vemos cómo ha ido y ajustamos lo que haga falta.</li>
+</ol>
 </div></section>
-
-<section id="sobre-mi" class="band"><div class="wrap">
-  <div class="two">
-    <div>
-      <span class="eyebrow">Sobre mí</span>
-      <h2>Una persona de confianza, no una empresa lejana</h2>
-      <p class="lead" style="font-size:1rem">Soy David Garcia, consultor de inteligencia artificial. Ayudo a que los negocios pequeños atiendan mejor a sus clientes sin perder horas en tareas repetitivas: lo ordeno, lo automatizo y me encargo de que funcione. Trabajas conmigo directamente, sin intermediarios ni jerga, y tus datos siempre son tuyos.</p>
-      <ul class="ticks"><li>Trato directo conmigo, de principio a fin</li><li>Explico todo en lenguaje claro, sin jerga</li><li>Los datos y el número de WhatsApp son siempre tuyos</li><li>No prometo milagros: prometo transparencia y trabajo bien hecho</li></ul>
-    </div>
-    <div class="card"><h3>¿Te da respeto la tecnología?</h3><p>Es normal. Por eso empezamos con una llamada corta, sin compromiso, y avanzamos solo si te da tranquilidad.</p></div>
-  </div>
+<section id="sobre-mi" class="about"><div class="wrap cols">
+<blockquote>Una persona de confianza, no una empresa lejana.</blockquote>
+<div>
+<p>Soy David Garcia, consultor de inteligencia artificial. Ayudo a que los negocios atiendan mejor a sus clientes sin perder horas en tareas repetitivas: lo ordeno, lo automatizo y me encargo de que funcione.</p>
+<p>Trabajas conmigo directamente, sin intermediarios ni jerga.</p>
+<ul><li>Trato directo conmigo, de principio a fin</li><li>Te lo explico en lenguaje claro</li><li>Los datos y el número de WhatsApp son siempre tuyos</li><li>No prometo milagros: prometo transparencia y trabajo bien hecho</li></ul>
+</div>
 </div></section>
-
-<section id="contacto"><div class="wrap">
-  <div class="two">
-    <div>
-      <span class="eyebrow">Contacto</span>
-      <h2>Reserva tu demostración gratuita de 15 minutos</h2>
-      <p class="lead" style="font-size:1rem">Cuéntame brevemente tu negocio y te propongo una cita. También puedes elegir directamente un hueco en el calendario.</p>
-      <div class="actions"><a class="btn gold" id="cal" href="#contacto">Elegir hueco en el calendario</a></div>
-    </div>
-    <form id="f" novalidate>
-      <label for="n">Nombre</label><input id="n" autocomplete="name" required>
-      <label for="e">Negocio o clínica</label><input id="e" autocomplete="organization">
-      <label for="c">Email o teléfono</label><input id="c" required>
-      <label for="m">¿Quieres contarme algo? (opcional)</label><textarea id="m"></textarea>
-      <label class="chk"><input type="checkbox" id="p" required> He leído la <a href="#legal">política de privacidad</a> y acepto que usen mis datos para responder a mi solicitud.</label>
-      <button class="btn gold" type="submit" style="width:100%;margin-top:16px">Enviar</button>
-      <div class="msg" id="msg"></div>
-    </form>
-  </div>
+<section id="faq"><div class="wrap">
+<span class="eyebrow">Preguntas frecuentes</span>
+<h2>Lo que suelen preguntarme</h2>
+<div class="faq">
+<details><summary>¿Cuánto cuesta?</summary><p>Depende de tu negocio y de lo que necesites. Tras la demo gratuita te envío una propuesta por escrito, clara y sin sorpresas.</p></details>
+<details><summary>¿Cuánto se tarda en ponerlo en marcha?</summary><p>Entre 3 días y 2 semanas, según tu situación con WhatsApp: número nuevo, WhatsApp Business o WhatsApp normal.</p></details>
+<details><summary>¿Quién es el dueño del número de WhatsApp y de los datos?</summary><p>Tú. El número y los datos de tus clientes son siempre de tu negocio, y firmamos un contrato de encargado de tratamiento de datos conforme al RGPD.</p></details>
+<details><summary>¿Y si el asistente no sabe responder o hay una urgencia?</summary><p>No inventa. Avisa a una persona de tu equipo y le pasa la conversación. En clínicas, tampoco da diagnósticos ni consejos médicos.</p></details>
+<details><summary>¿Qué pasa si quiero pausarlo o darlo de baja?</summary><p>El servicio se puede pausar o dar de baja según lo acordado en el contrato.</p></details>
+<details><summary>¿Solo trabajas con clínicas?</summary><p>No. Las clínicas fueron el primer caso, pero el asistente, las reseñas y las automatizaciones sirven para cualquier negocio que reciba clientes por WhatsApp o tenga tareas repetitivas.</p></details>
+</div>
+<p style="color:var(--muted);font-size:.9rem;margin-top:18px">Cada negocio es distinto y los resultados dependen de cada caso.</p>
 </div></section>
-
-<section id="legal" class="band"><div class="wrap">
-  <span class="eyebrow">Legal</span>
-  <h2>Aviso legal, privacidad y cookies</h2>
-  <p class="note" style="margin-top:0">Borrador orientativo. Completa los datos marcados y revísalo con un gestor o abogado antes de publicar.</p>
-  <details><summary>Aviso legal</summary><p>Titular: David Garcia · NIF: <span class="pend">[NIF]</span> · Domicilio: <span class="pend">[Dirección]</span> · Email: <span class="pend">[email de contacto]</span>. Esta web ofrece información sobre servicios de consultoría de inteligencia artificial.</p></details>
-  <details><summary>Política de privacidad</summary><p>Responsable: David Garcia (NIF <span class="pend">[NIF]</span>). Finalidad: atender las solicitudes enviadas mediante el formulario. Base legal: tu consentimiento. Conservación: el tiempo necesario para atender tu solicitud. Derechos: acceso, rectificación, supresión, oposición, limitación y portabilidad, escribiendo a <span class="pend">[email]</span>. Puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p></details>
-  <details><summary>Política de cookies</summary><p><span class="pend">[Confirmar según las herramientas que se instalen]</span> Esta web no usa cookies publicitarias. Si más adelante se añade analítica u otras herramientas, se actualizará esta información y se solicitará el consentimiento cuando corresponda.</p></details>
+<section id="contacto" class="contact dark"><div class="wrap cols">
+<div>
+<span class="eyebrow">Contacto</span>
+<h2>Cuéntame tu caso. La demo son 15 minutos y no cuesta nada.</h2>
+<p class="lead">Te enseño el asistente funcionando con los datos de tu negocio. Sin compromiso.</p>
+<div class="way">
+<a class="btn" id="cal" href="mailto:info@vantiqconsulting.com">Pedir mi demo por correo <span class="arrow" aria-hidden="true">→</span></a>
+<div><a class="mail" href="mailto:info@vantiqconsulting.com">info@vantiqconsulting.com</a><small>Te respondo lo antes posible.</small></div>
+</div>
+</div>
+<form id="f" novalidate>
+<h3>O déjame tus datos</h3>
+<p class="hint">Solo necesito dos cosas para empezar.</p>
+<label for="n">Nombre</label><input id="n" autocomplete="name" required>
+<label for="c">Email o teléfono</label><input id="c" autocomplete="email" required>
+<label for="e">Tu negocio <small>(opcional)</small></label><input id="e" autocomplete="organization">
+<label for="m">¿Qué te gustaría automatizar? <small>(opcional)</small></label><textarea id="m"></textarea>
+<label class="chk"><input type="checkbox" id="p" required><span>He leído la <a href="#legal">política de privacidad</a> y acepto que usen mis datos para responder a mi solicitud.</span></label>
+<button class="btn" type="submit">Enviar solicitud</button>
+<div class="msg" id="msg" role="status" aria-live="polite"></div>
+</form>
+</div></section>
+<section id="legal" class="legal"><div class="wrap">
+<h2>Aviso legal, privacidad y cookies</h2>
+<p style="color:var(--muted);font-size:.9rem;margin-top:8px">Borrador orientativo. Completa los datos marcados y revísalo con un gestor o abogado antes de publicar.</p>
+<div class="faq">
+<details><summary>Aviso legal</summary><p>Titular: David Garcia · NIF: <span class="pend">[NIF]</span> · Domicilio: <span class="pend">[Dirección]</span> · Email: <a href="mailto:info@vantiqconsulting.com">info@vantiqconsulting.com</a>. Esta web ofrece información sobre servicios de consultoría de inteligencia artificial.</p></details>
+<details><summary>Política de privacidad</summary><p>Responsable: David Garcia (NIF <span class="pend">[NIF]</span>). Finalidad: atender las solicitudes enviadas mediante el formulario. Base legal: tu consentimiento. Conservación: el tiempo necesario para atender tu solicitud. Derechos: acceso, rectificación, supresión, oposición, limitación y portabilidad, escribiendo a <a href="mailto:info@vantiqconsulting.com">info@vantiqconsulting.com</a>. Puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p></details>
+<details><summary>Política de cookies</summary><p><span class="pend">[Confirmar según las herramientas que se instalen]</span> Esta web no usa cookies publicitarias y las tipografías se cargan desde la red de distribución jsDelivr, que puede registrar la dirección IP de la visita. Si más adelante se añade analítica u otras herramientas, se actualizará esta información y se solicitará el consentimiento cuando corresponda.</p></details>
+</div>
 </div></section>
 </main>
-
-<footer><div class="wrap">© <span id="y"></span> Vantiq Consulting · <a href="#legal">Aviso legal, privacidad y cookies</a></div></footer>
-
+<footer><div class="wrap"><span>© <span id="y"></span> Vantiq Consulting</span><span><a href="#legal">Aviso legal, privacidad y cookies</a> · <a href="mailto:info@vantiqconsulting.com">info@vantiqconsulting.com</a></span></div></footer>
+<div class="mbar" id="mbar"><a class="btn cta" href="#contacto">Reservar demo gratuita</a></div>
 <dialog class="demo" id="demo" aria-labelledby="demoT">
-  <div class="demo-bar"><b id="demoT">Demo</b><button type="button" class="demo-x" id="demoX" aria-label="Cerrar la demo">✕</button></div>
-  <iframe id="demoF" title="Demostración" loading="lazy"></iframe>
-  <div class="demo-foot"><a class="btn gold cta" id="demoCta" href="#contacto">Reserva tu demostración gratuita</a></div>
+<div class="demo-bar"><b id="demoT">Demo</b><button type="button" class="demo-x" id="demoX" aria-label="Cerrar la demo">✕</button></div>
+<iframe id="demoF" title="Demostración" loading="lazy"></iframe>
+<div class="demo-foot"><a class="btn cta" id="demoCta" href="#contacto">Reserva tu demo gratuita</a></div>
 </dialog>
 <script>
-// ⚙️ CONFIGURACIÓN
-const CALENDAR_URL = "";   // Enlace de tu calendario (Calendly, Cal.com...)
-const CONTACT_EMAIL = "";  // Email donde recibir los mensajes del formulario
+// CONFIGURACIÓN
+const CALENDAR_URL = "https://cal.com/vantiqconsulting/demo";   // Enlace de tu calendario (Cal.com). Si se rellena, los botones de reserva llevan al calendario.
+const CONTACT_EMAIL = "info@vantiqconsulting.com";
 const FORM_URL = "";       // (Opcional) receptor del formulario, p. ej. Google Apps Script
-
 const $ = id => document.getElementById(id);
 $("y").textContent = new Date().getFullYear();
-if(CALENDAR_URL){
-  $("cal").href = CALENDAR_URL; $("cal").target = "_blank"; $("cal").rel = "noopener";
-  document.querySelectorAll(".cta").forEach(a => { a.href = CALENDAR_URL; a.target = "_blank"; a.rel = "noopener"; });
+const subject = "Quiero una demo gratuita de 15 minutos";
+const hello = "Hola David,\n\nMe gustaría una demo de 15 minutos.\n\nMi negocio:\nMi teléfono:\n\nGracias.";
+const cal = $("cal");
+if (CALENDAR_URL) {
+cal.href = CALENDAR_URL; cal.target = "_blank"; cal.rel = "noopener";
+cal.firstChild.textContent = "Elegir hueco en el calendario ";
+document.querySelectorAll(".cta").forEach(a => { a.href = CALENDAR_URL; a.target = "_blank"; a.rel = "noopener"; });
+} else {
+cal.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(hello);
 }
-$("f").addEventListener("submit", async e => {
-  e.preventDefault();
-  const n=$("n").value.trim(), c=$("c").value.trim(), m=$("m").value.trim(), e2=$("e").value.trim();
-  const msg=$("msg"); msg.style.display="block"; msg.className="msg";
-  if(!n || !c || !$("p").checked){ msg.textContent="Completa tu nombre, un email o teléfono y acepta la política de privacidad."; return; }
-  const body = `Nombre: ${n}\nNegocio: ${e2||"—"}\nContacto: ${c}\nMensaje: ${m||"—"}`;
-  if(FORM_URL){
-    try { await fetch(FORM_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({nombre:n,negocio:e2,contacto:c,mensaje:m})});
-      msg.className="msg ok"; msg.textContent="¡Gracias! Te responderé lo antes posible."; $("f").reset(); } catch(_){ msg.textContent="No se pudo enviar. Inténtalo de nuevo más tarde."; }
-  } else if(CONTACT_EMAIL){
-    location.href = "mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("Solicitud de demostración")+"&body="+encodeURIComponent(body);
-  } else { msg.textContent="El formulario aún no está conectado."; }
+$("f").addEventListener("submit", async ev => {
+ev.preventDefault();
+const n = $("n"), c = $("c"), p = $("p"), msg = $("msg");
+const m = $("m").value.trim(), neg = $("e").value.trim();
+msg.style.display = "block"; msg.className = "msg";
+[n, c].forEach(x => x.classList.toggle("err", !x.value.trim()));
+if (!n.value.trim() || !c.value.trim() || !p.checked) {
+msg.textContent = "Escribe tu nombre y un email o teléfono, y acepta la política de privacidad.";
+(!n.value.trim() ? n : !c.value.trim() ? c : p).focus(); return;
+}
+const body = `Nombre: ${n.value.trim()}\nNegocio: ${neg || "—"}\nContacto: ${c.value.trim()}\nMensaje: ${m || "—"}`;
+if (FORM_URL) {
+try {
+await fetch(FORM_URL, {method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain"}, body:JSON.stringify({nombre:n.value.trim(), negocio:neg, contacto:c.value.trim(), mensaje:m})});
+msg.className = "msg ok"; msg.textContent = "¡Gracias! Te respondo lo antes posible."; $("f").reset();
+} catch (_) { msg.textContent = "No se pudo enviar. Escríbeme a " + CONTACT_EMAIL + "."; }
+} else {
+msg.className = "msg ok";
+msg.textContent = "Se abrirá tu correo con el mensaje preparado. Solo tienes que enviarlo. Si no se abre, escríbeme a " + CONTACT_EMAIL + ".";
+location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+}
 });
-
-// Ventana de demo (dentro de la propia página)
-(function(){
-  const d=$("demo"), f=$("demoF");
-  if(!d || typeof d.showModal!=="function") return;   // sin soporte: el enlace abre la demo en su propia página
-  document.querySelectorAll("a[data-demo]").forEach(a=>a.addEventListener("click",e=>{
-    e.preventDefault();
-    $("demoT").textContent=a.dataset.title||"Demo";
-    f.title=a.dataset.title||"Demostración";
-    f.src=a.dataset.demo;
-    d.showModal();
-  }));
-  const close=()=>{ if(d.open) d.close(); };
-  d.addEventListener("close",()=>{ f.src="about:blank"; });
-  $("demoX").addEventListener("click",close);
-  d.addEventListener("click",e=>{ if(e.target===d) close(); });   // clic fuera
-  $("demoCta").addEventListener("click",close);
+// Demo dentro de la página
+(function () {
+const d = $("demo"), f = $("demoF");
+if (!d || typeof d.showModal !== "function") return;
+document.querySelectorAll("a[data-demo]").forEach(a => a.addEventListener("click", e => {
+e.preventDefault();
+$("demoT").textContent = a.dataset.title || "Demo";
+f.title = a.dataset.title || "Demostración";
+f.src = a.dataset.demo;
+d.showModal();
+}));
+const close = () => { if (d.open) d.close(); };
+d.addEventListener("close", () => { f.src = "about:blank"; });
+$("demoX").addEventListener("click", close);
+d.addEventListener("click", e => { if (e.target === d) close(); });
+$("demoCta").addEventListener("click", close);
+})();
+// La barra de reserva del móvil se esconde cuando ya estás en contacto
+(function () {
+const bar = $("mbar"), t = $("contacto");
+if (!bar || !("IntersectionObserver" in window)) return;
+new IntersectionObserver(es => bar.classList.toggle("hide", es[0].isIntersecting), {threshold: .15}).observe(t);
 })();
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
