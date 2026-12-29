@@ -92,20 +92,42 @@ section{padding:96px 0}
 .three p{margin:0;color:var(--muted);font-size:.98rem}
 @media(max-width:760px){.three{grid-template-columns:1fr}.three div,.three div+div{padding:20px 0;border-left:0;border-top:1px solid var(--line)}.three div:first-child{border-top:0}}
 .svc{margin-top:44px;border-top:2px solid var(--ink)}
-.row{display:grid;grid-template-columns:80px 1fr 1.25fr;gap:32px;padding:34px 0;border-bottom:1px solid var(--line);align-items:start}
-.row .n{font:500 1rem var(--head);color:var(--muted);padding-top:6px}
+.row{display:grid;grid-template-columns:52px 1fr 1fr;gap:28px;padding:44px 0;border-bottom:1px solid var(--line);align-items:start}
+.row .ico+div{padding-top:9px}
+.row .ico{width:52px;height:52px;color:var(--blue)}
+.row .ico img,.row .ico svg{display:block;width:100%;height:100%}
 .row h3{font-size:clamp(1.4rem,2.6vw,1.9rem)}
 .tag{display:inline-flex;align-items:center;gap:7px;font:600 .72rem var(--body);letter-spacing:.08em;text-transform:uppercase;margin-top:12px;color:var(--ok)}
 .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
 .tag.soon{color:var(--muted)}
+.row .tag{margin-bottom:16px}
 .row p{margin:0 0 14px;color:var(--muted)}
+.scene{background:radial-gradient(420px 260px at 100% 0%,#0f5366 0%,transparent 70%),var(--night);color:var(--on-night);border-radius:18px;padding:18px 20px 22px;font-size:.92rem;line-height:1.45;display:flex;flex-direction:column;gap:10px;margin-left:20px}
+.scene .cap{align-self:flex-end;font-size:.78rem;color:var(--on-night-muted)}
+.scene .b{max-width:82%;padding:10px 14px;border-radius:14px;background:#fff;color:var(--ink);align-self:flex-start;border-bottom-left-radius:4px}
+.scene .b.a{align-self:flex-end;background:var(--blue);color:#fff;border-radius:14px 14px 4px 14px}
+.scene .done{display:flex;align-items:center;gap:10px;margin-top:6px;padding-top:14px;border-top:1px solid rgba(169,195,202,.28);font-weight:600}
+.scene .done svg{width:20px;height:20px;flex:none;color:var(--blue-soft)}
+.scene .rev{background:#fff;color:var(--ink);border-radius:14px;padding:14px 16px}
+.scene .stars{display:flex;gap:3px;margin:4px 0 8px;color:#e0a100}
+.scene .stars svg{width:20px;height:20px}
+.scene .rep{margin-left:28px;position:relative;border-radius:14px;padding:14px 16px;background:var(--blue);color:#fff}
+.scene .rep::before{content:"";position:absolute;left:-16px;top:-10px;width:16px;height:34px;border-left:2px solid var(--blue-soft);border-bottom:2px solid var(--blue-soft);border-bottom-left-radius:10px}
+.scene b{display:block}
+.flow{display:flex;flex-direction:column;gap:26px;padding:4px 0}
+.flow div{display:grid;grid-template-columns:52px 1fr;column-gap:16px;align-items:center;position:relative}
+.flow svg{grid-row:span 2;width:52px;height:52px;padding:13px;border-radius:14px;background:#fff;color:var(--blue)}
+.flow div:last-child svg{background:var(--blue);color:#fff}
+.flow div+div::before{content:"";position:absolute;left:25px;top:-26px;height:26px;border-left:2px dashed var(--blue-soft)}
+.flow b{align-self:end}.flow span{align-self:start;color:var(--on-night-muted)}
 .row ul{margin:0 0 16px;padding-left:1.1em;color:var(--muted);font-size:.98rem}
 .row li{margin:4px 0}
 .more{font-weight:600;text-decoration:none;display:inline-flex;gap:6px;align-items:center;min-height:44px;background:none;border:0;padding:0;font-size:1rem;font-family:inherit;color:var(--blue);cursor:pointer}
 .more:hover{text-decoration:underline}
 .soonlist{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
 .soonlist li{border:1px dashed #9fb0b4;border-radius:999px;padding:8px 16px;font-size:.92rem;color:var(--muted)}
-@media(max-width:860px){.row{grid-template-columns:1fr;gap:10px;padding:28px 0}.row .n{padding:0}}
+@media(max-width:860px){.row{grid-template-columns:1fr;gap:16px;padding:32px 0}.row .ico+div{padding:0}.scene{margin:6px 0 0;padding:16px 16px 20px}}
+.marks{margin:28px 0 0;font-size:.85rem;color:var(--muted);max-width:52em}
 .clin{background:var(--night2);color:var(--on-night)}
 .clin .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px}
 .clin dl{margin:0}
@@ -238,34 +260,54 @@ html{scroll-behavior:auto}
 <h2>Lo que puedo montar para tu negocio</h2>
 <div class="svc">
 <article class="row">
-<div class="n">01</div>
-<div><h3>Asistente de WhatsApp</h3><span class="tag">Disponible</span></div>
-<div>
+<div class="ico"><img src="img/whatsapp.svg" width="52" height="52" alt="Logo de WhatsApp"></div>
+<div><h3>Asistente de WhatsApp</h3><span class="tag">Disponible</span>
 <p>Contesta en segundos, a cualquier hora, con la información de tu negocio. Se coordina con tu agenda y avisa a una persona cuando hace falta.</p>
 <ul><li>Resuelve dudas frecuentes</li><li>Agenda, cambia y cancela citas</li><li>Envía recordatorios para confirmar o modificar</li></ul>
 <a class="more" href="demo-asistente.html" data-demo="demo-asistente.html" data-title="Demo del asistente de WhatsApp">Ver la demo <span class="arrow" aria-hidden="true">→</span></a>
 </div>
+<div class="scene" role="img" aria-label="Ejemplo inventado: un cliente pide cambiar su cita del martes a las 21:15, el asistente le ofrece dos huecos, la cambia al jueves a las 16:30 y la agenda queda actualizada">
+<span class="cap">Conversación de ejemplo · 21:15</span>
+<div class="b">Hola, ¿puedo cambiar mi cita del martes?</div>
+<div class="b a">Claro. Tengo el miércoles a las 9:00 o el jueves a las 16:30.</div>
+<div class="b">El jueves</div>
+<div class="b a">Cambiada. Te lo recuerdo el día antes.</div>
+<div class="done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 2.5V6M16 2.5V6M9 15.5l2 2 4-4"/></svg>Tu agenda: jueves, 16:30</div>
+</div>
 </article>
 <article class="row">
-<div class="n">02</div>
-<div><h3>Respondedor de reseñas de Google</h3><span class="tag">Disponible</span></div>
-<div>
+<div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M10 5h28a6 6 0 016 6v20a6 6 0 01-6 6H24l-10 8v-8h-4a6 6 0 01-6-6V11a6 6 0 016-6z"/><path fill="currentColor" stroke="none" d="M24 10.5l3.2 6.7 7.3 1-5.3 5.1 1.3 7.3-6.5-3.5-6.5 3.5 1.3-7.3-5.3-5.1 7.3-1z"/></svg></div>
+<div><h3>Respondedor de reseñas de Google</h3><span class="tag">Disponible</span>
 <p>Cada reseña nueva recibe una respuesta con el tono de tu negocio. Tú decides cómo se publica.</p>
 <ul><li>Aprobación con un toque, o automática en reseñas de 4 y 5 estrellas</li><li>Las de 1 a 3 estrellas siempre pasan por ti</li><li>Sin datos de salud ni confirmar que la persona sea cliente</li></ul>
 <a class="more" href="demo-resenas.html" data-demo="demo-resenas.html" data-title="Demo de respuestas a reseñas">Ver la demo <span class="arrow" aria-hidden="true">→</span></a>
 </div>
+<div class="scene" role="img" aria-label="Ejemplo inventado: una reseña de cinco estrellas y la respuesta preparada, publicada después de que el negocio la apruebe con un toque">
+<span class="cap">Reseña de ejemplo</span>
+<div class="rev"><b>Marta</b><div class="stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg></div>Trato muy cercano y todo explicado con calma. Volveré.</div>
+<div class="rep"><b>Respuesta de tu negocio</b>Gracias por tus palabras, Marta. Nos alegra mucho leerte.</div>
+<div class="done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>Aprobada por ti con un toque</div>
+</div>
 </article>
 <article class="row">
-<div class="n">03</div>
-<div><h3>Automatización a medida</h3><span class="tag">Bajo encargo</span></div>
-<div>
+<div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="4" y="5" width="15" height="15" rx="4"/><rect x="29" y="28" width="15" height="15" rx="4"/><path d="M19 12.5h11a6.5 6.5 0 016.5 6.5v9M29 35.5H18a6.5 6.5 0 01-6.5-6.5v-9"/></svg></div>
+<div><h3>Automatización a medida</h3><span class="tag">Bajo encargo</span>
 <p>¿Hay una tarea repetitiva que te come la semana? Si se puede automatizar, lo estudiamos juntos y te digo con claridad si merece la pena o no.</p>
 <a class="more" href="#contacto">Cuéntame tu caso <span class="arrow" aria-hidden="true">→</span></a>
+</div>
+<div class="scene" role="img" aria-label="Ejemplo de automatización: llega un correo con un pedido, los datos se apuntan solos en tu hoja y tú recibes un aviso para revisarlo">
+<span class="cap">Flujo de ejemplo</span>
+<div class="flow">
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="M3 7l9 6.5L21 7"/></svg><b>Llega un pedido por correo</b><span>Como siempre</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M10 3v18"/></svg><b>Se apunta en tu hoja</b><span>Sin copiar y pegar</span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5a6 6 0 0112 0c0 6 2.5 7 2.5 7h-17S6 15.5 6 9.5zM10 20.5a2.3 2.3 0 004 0"/></svg><b>Te llega un aviso</b><span>Lo revisas y listo</span></div>
+</div>
 </div>
 </article>
 </div>
 <p style="margin:30px 0 0;color:var(--muted)"><b style="color:var(--ink)">En desarrollo.</b> Si alguno te interesa, dímelo en la demo y lo tendré en cuenta:</p>
 <ul class="soonlist"><li>Agendador de llamadas</li><li>Llamadas perdidas bajo control</li><li>Formación para tu equipo</li></ul>
+<p class="marks">WhatsApp es una marca de WhatsApp LLC y Google es una marca de Google LLC. Vantiq Consulting es independiente y no cuenta con su patrocinio ni su respaldo.</p>
 </div></section>
 <section id="clinicas" class="clin dark"><div class="wrap">
 <span class="eyebrow">Un caso concreto</span>
